@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── VECTR Design Tokens ─────────────────────────────────────────────────── */
+:root {
+  --bg-primary:          #0D0D0D;
+  --bg-secondary:        #141414;
+  --bg-card:             #1A1A1A;
+  --bg-elevated:         #222222;
+  --border:              #2A2A2A;
+  --accent-green:        #4A6741;
+  --accent-green-bright: #6B9E60;
+  --accent-amber:        #C8842A;
+  --text-primary:        #F0F0EC;
+  --text-secondary:      #8A8A85;
+  --text-data:           #E8E0C8;
+  --titanium:            #9A9A9F;
+}
+
+/* ─── Base ────────────────────────────────────────────────────────────────── */
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter Tight', 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── Scanline texture ────────────────────────────────────────────────────── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.025) 2px,
+    rgba(0, 0, 0, 0.025) 4px
+  );
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* ─── Typography utilities ────────────────────────────────────────────────── */
+.font-heading { font-family: 'Sora', system-ui, sans-serif; }
+.font-data    { font-family: 'Orbitron', monospace; letter-spacing: 0.05em; }
+
+/* ─── Component utilities ─────────────────────────────────────────────────── */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
+
+.card-elevated {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
+
+/* Glassmorphism card with green border glow on hover */
+.card-glass {
+  background: rgba(26, 26, 26, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+.card-glass:hover {
+  border-color: rgba(107, 158, 96, 0.4);
+  box-shadow: 0 0 0 1px rgba(107, 158, 96, 0.2), 0 8px 32px rgba(0, 0, 0, 0.5);
+  transform: translateY(-2px) scale(1.005);
+}
+
+/* Stat value — Orbitron data readout */
+.stat-value {
+  font-family: 'Orbitron', monospace;
+  color: var(--text-data);
+  letter-spacing: 0.05em;
+}
+
+/* Accent bar fills */
+.bar-good   { background: var(--accent-green-bright); }
+.bar-warn   { background: var(--accent-amber); }
+.bar-danger { background: #C84242; }

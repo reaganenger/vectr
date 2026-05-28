@@ -1,0 +1,1453 @@
+{
+  "components": [
+    {
+      "id": "bow-mathews-phase4-29",
+      "category": "bow",
+      "brand": "Mathews",
+      "model": "Phase 4 29",
+      "specs": {
+        "ibo_fps": 340,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6,
+        "axle_to_axle": 29,
+        "year": 2023,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-mathews-phase4-33",
+      "category": "bow",
+      "brand": "Mathews",
+      "model": "Phase 4 33",
+      "specs": {
+        "ibo_fps": 336,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.5,
+        "axle_to_axle": 33,
+        "year": 2023,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-mathews-liftx-29",
+      "category": "bow",
+      "brand": "Mathews",
+      "model": "Lift X 29.5",
+      "specs": {
+        "ibo_fps": 348,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6,
+        "axle_to_axle": 29.5,
+        "year": 2025,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-mathews-liftx-33",
+      "category": "bow",
+      "brand": "Mathews",
+      "model": "Lift X 33",
+      "specs": {
+        "ibo_fps": 343,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.5,
+        "axle_to_axle": 33,
+        "year": 2025,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-hoyt-rx8",
+      "category": "bow",
+      "brand": "Hoyt",
+      "model": "Carbon RX-8",
+      "specs": {
+        "ibo_fps": 335,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6,
+        "axle_to_axle": 33.5,
+        "year": 2022,
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-hoyt-rx10",
+      "category": "bow",
+      "brand": "Hoyt",
+      "model": "Carbon RX-10",
+      "specs": {
+        "ibo_fps": 342,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.125,
+        "axle_to_axle": 30.5,
+        "year": 2026,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-hoyt-rx10-ultra",
+      "category": "bow",
+      "brand": "Hoyt",
+      "model": "Carbon RX-10 Ultra",
+      "specs": {
+        "ibo_fps": 340,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.375,
+        "axle_to_axle": 33.5,
+        "year": 2026,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-hoyt-alpha-ax3-29",
+      "category": "bow",
+      "brand": "Hoyt",
+      "model": "Alpha AX-3 29",
+      "specs": {
+        "ibo_fps": 340,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.375,
+        "axle_to_axle": 29.5,
+        "year": 2026,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-hoyt-alpha-ax3-33",
+      "category": "bow",
+      "brand": "Hoyt",
+      "model": "Alpha AX-3 33",
+      "specs": {
+        "ibo_fps": 340,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.375,
+        "axle_to_axle": 33.6,
+        "year": 2026,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-hoyt-enduro",
+      "category": "bow",
+      "brand": "Hoyt",
+      "model": "Enduro",
+      "specs": {
+        "ibo_fps": 328,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 7,
+        "axle_to_axle": 30,
+        "year": 2026,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-bowtech-deadlock",
+      "category": "bow",
+      "brand": "Bowtech",
+      "model": "Deadlock",
+      "specs": {
+        "ibo_fps": 340,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6,
+        "axle_to_axle": 33,
+        "year": 2022,
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-bowtech-proven34",
+      "category": "bow",
+      "brand": "Bowtech",
+      "model": "Proven 34",
+      "specs": {
+        "ibo_fps": 336,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.625,
+        "axle_to_axle": 34,
+        "year": 2025,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-bowtech-proven34-ld",
+      "category": "bow",
+      "brand": "Bowtech",
+      "model": "Proven 34 LD",
+      "specs": {
+        "ibo_fps": 331,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 7,
+        "axle_to_axle": 34,
+        "year": 2025,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-bowtech-virtue",
+      "category": "bow",
+      "brand": "Bowtech",
+      "model": "Virtue",
+      "specs": {
+        "ibo_fps": 341,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.25,
+        "axle_to_axle": 31.5,
+        "year": 2025,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-bowtech-core-ss",
+      "category": "bow",
+      "brand": "Bowtech",
+      "model": "Core SS",
+      "specs": {
+        "ibo_fps": 337,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.25,
+        "axle_to_axle": 31.5,
+        "year": 2024,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-pse-mach34",
+      "category": "bow",
+      "brand": "PSE",
+      "model": "Mach 34",
+      "specs": {
+        "ibo_fps": 330,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.75,
+        "axle_to_axle": 34,
+        "year": 2022,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-pse-mach30ds",
+      "category": "bow",
+      "brand": "PSE",
+      "model": "Mach 30 DS",
+      "specs": {
+        "ibo_fps": 338,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6,
+        "axle_to_axle": 30,
+        "year": 2024,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-pse-mach33ds",
+      "category": "bow",
+      "brand": "PSE",
+      "model": "Mach 33 DS",
+      "specs": {
+        "ibo_fps": 335,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.625,
+        "axle_to_axle": 33,
+        "year": 2025,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-pse-evolve30ds",
+      "category": "bow",
+      "brand": "PSE",
+      "model": "Evolve 30 DS",
+      "specs": {
+        "ibo_fps": 338,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.125,
+        "axle_to_axle": 30,
+        "year": 2024,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-pse-decree",
+      "category": "bow",
+      "brand": "PSE",
+      "model": "Decree",
+      "specs": {
+        "ibo_fps": 337,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.5,
+        "axle_to_axle": 31.5,
+        "year": 2025,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-bear-redemption-ex",
+      "category": "bow",
+      "brand": "Bear",
+      "model": "Redemption EX",
+      "specs": {
+        "ibo_fps": 338,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.25,
+        "axle_to_axle": 32,
+        "year": 2022,
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-bear-surpass",
+      "category": "bow",
+      "brand": "Bear",
+      "model": "Surpass",
+      "specs": {
+        "ibo_fps": 335,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.25,
+        "axle_to_axle": 32,
+        "year": 2024,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-bear-whitetail-maxx",
+      "category": "bow",
+      "brand": "Bear",
+      "model": "Whitetail MAXX",
+      "specs": {
+        "ibo_fps": 339,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.5,
+        "axle_to_axle": 31,
+        "year": 2024,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-bear-alaskan-pro",
+      "category": "bow",
+      "brand": "Bear",
+      "model": "Alaskan Pro",
+      "specs": {
+        "ibo_fps": 339,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.25,
+        "axle_to_axle": 33,
+        "year": 2024,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-bear-paradigm",
+      "category": "bow",
+      "brand": "Bear",
+      "model": "Paradigm RTH",
+      "specs": {
+        "ibo_fps": 333,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.5,
+        "axle_to_axle": 33,
+        "year": 2024,
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "bow-prime-nexus3",
+      "category": "bow",
+      "brand": "Prime",
+      "model": "Nexus 3",
+      "specs": {
+        "ibo_fps": 332,
+        "draw_weight": 70,
+        "draw_length": 29,
+        "brace_height": 6.25,
+        "axle_to_axle": 32,
+        "year": 2022,
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-easton-axis5mm-260",
+      "category": "shaft",
+      "brand": "Easton",
+      "model": "Axis 5mm 260",
+      "specs": {
+        "gpi": 11.9,
+        "spine": 260,
+        "outer_diameter": 0.244,
+        "inner_diameter": 0.204,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-easton-axis5mm-300",
+      "category": "shaft",
+      "brand": "Easton",
+      "model": "Axis 5mm 300",
+      "specs": {
+        "gpi": 10.2,
+        "spine": 300,
+        "outer_diameter": 0.244,
+        "inner_diameter": 0.204,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-easton-axis5mm-340",
+      "category": "shaft",
+      "brand": "Easton",
+      "model": "Axis 5mm 340",
+      "specs": {
+        "gpi": 9.5,
+        "spine": 340,
+        "outer_diameter": 0.244,
+        "inner_diameter": 0.204,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-easton-axis5mm-400",
+      "category": "shaft",
+      "brand": "Easton",
+      "model": "Axis 5mm 400",
+      "specs": {
+        "gpi": 8.7,
+        "spine": 400,
+        "outer_diameter": 0.244,
+        "inner_diameter": 0.204,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": true
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-easton-axis5mm-500",
+      "category": "shaft",
+      "brand": "Easton",
+      "model": "Axis 5mm 500",
+      "specs": {
+        "gpi": 8.1,
+        "spine": 500,
+        "outer_diameter": 0.244,
+        "inner_diameter": 0.204,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-easton-fmj5mm-300",
+      "category": "shaft",
+      "brand": "Easton",
+      "model": "FMJ 5mm 300",
+      "specs": {
+        "gpi": 14.1,
+        "spine": 300,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.166,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "fmj",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-easton-fmj5mm-340",
+      "category": "shaft",
+      "brand": "Easton",
+      "model": "FMJ 5mm 340",
+      "specs": {
+        "gpi": 12.8,
+        "spine": 340,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.166,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "fmj",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-easton-fmj5mm-400",
+      "category": "shaft",
+      "brand": "Easton",
+      "model": "FMJ 5mm 400",
+      "specs": {
+        "gpi": 11.2,
+        "spine": 400,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.166,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "fmj",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-easton-axislr-300",
+      "category": "shaft",
+      "brand": "Easton",
+      "model": "Axis Long Range 4mm 300",
+      "specs": {
+        "gpi": 8.5,
+        "spine": 300,
+        "outer_diameter": 0.204,
+        "inner_diameter": 0.166,
+        "length_options": [
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-easton-axislr-340",
+      "category": "shaft",
+      "brand": "Easton",
+      "model": "Axis Long Range 4mm 340",
+      "specs": {
+        "gpi": 7.9,
+        "spine": 340,
+        "outer_diameter": 0.204,
+        "inner_diameter": 0.166,
+        "length_options": [
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-easton-axislr-400",
+      "category": "shaft",
+      "brand": "Easton",
+      "model": "Axis Long Range 4mm 400",
+      "specs": {
+        "gpi": 7.2,
+        "spine": 400,
+        "outer_diameter": 0.204,
+        "inner_diameter": 0.166,
+        "length_options": [
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-goldtip-kinetic-pierce-300",
+      "category": "shaft",
+      "brand": "Gold Tip",
+      "model": "Kinetic Pierce 300",
+      "specs": {
+        "gpi": 10,
+        "spine": 300,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.204,
+        "length_options": [
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-goldtip-kinetic-pierce-340",
+      "category": "shaft",
+      "brand": "Gold Tip",
+      "model": "Kinetic Pierce 340",
+      "specs": {
+        "gpi": 9.2,
+        "spine": 340,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.204,
+        "length_options": [
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-goldtip-kinetic-pierce-400",
+      "category": "shaft",
+      "brand": "Gold Tip",
+      "model": "Kinetic Pierce 400",
+      "specs": {
+        "gpi": 8.4,
+        "spine": 400,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.204,
+        "length_options": [
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-goldtip-hunter-xt-300",
+      "category": "shaft",
+      "brand": "Gold Tip",
+      "model": "Hunter XT 300",
+      "specs": {
+        "gpi": 9.4,
+        "spine": 300,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.204,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-goldtip-hunter-xt-340",
+      "category": "shaft",
+      "brand": "Gold Tip",
+      "model": "Hunter XT 340",
+      "specs": {
+        "gpi": 8.8,
+        "spine": 340,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.204,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-goldtip-hunter-xt-400",
+      "category": "shaft",
+      "brand": "Gold Tip",
+      "model": "Hunter XT 400",
+      "specs": {
+        "gpi": 8.2,
+        "spine": 400,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.204,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-goldtip-hunter-xt-500",
+      "category": "shaft",
+      "brand": "Gold Tip",
+      "model": "Hunter XT 500",
+      "specs": {
+        "gpi": 7.6,
+        "spine": 500,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.204,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-goldtip-pro-hunter-300",
+      "category": "shaft",
+      "brand": "Gold Tip",
+      "model": "Pro Hunter 300",
+      "specs": {
+        "gpi": 9.7,
+        "spine": 300,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.204,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-goldtip-pro-hunter-340",
+      "category": "shaft",
+      "brand": "Gold Tip",
+      "model": "Pro Hunter 340",
+      "specs": {
+        "gpi": 9.1,
+        "spine": 340,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.204,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-goldtip-pro-hunter-400",
+      "category": "shaft",
+      "brand": "Gold Tip",
+      "model": "Pro Hunter 400",
+      "specs": {
+        "gpi": 8.3,
+        "spine": 400,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.204,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-ce-maxima-red-250",
+      "category": "shaft",
+      "brand": "Carbon Express",
+      "model": "Maxima Red 250",
+      "specs": {
+        "gpi": 11.6,
+        "spine": 250,
+        "outer_diameter": 0.3,
+        "inner_diameter": 0.244,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-ce-maxima-red-300",
+      "category": "shaft",
+      "brand": "Carbon Express",
+      "model": "Maxima Red 300",
+      "specs": {
+        "gpi": 10.4,
+        "spine": 300,
+        "outer_diameter": 0.3,
+        "inner_diameter": 0.244,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-ce-maxima-red-350",
+      "category": "shaft",
+      "brand": "Carbon Express",
+      "model": "Maxima Red 350",
+      "specs": {
+        "gpi": 9.5,
+        "spine": 350,
+        "outer_diameter": 0.3,
+        "inner_diameter": 0.244,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-ce-maxima-red-400",
+      "category": "shaft",
+      "brand": "Carbon Express",
+      "model": "Maxima Red 400",
+      "specs": {
+        "gpi": 8.8,
+        "spine": 400,
+        "outer_diameter": 0.3,
+        "inner_diameter": 0.244,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-ce-maxima-blu-250",
+      "category": "shaft",
+      "brand": "Carbon Express",
+      "model": "Maxima BLU RZ 250",
+      "specs": {
+        "gpi": 9.5,
+        "spine": 250,
+        "outer_diameter": 0.244,
+        "inner_diameter": 0.166,
+        "length_options": [
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-ce-maxima-blu-300",
+      "category": "shaft",
+      "brand": "Carbon Express",
+      "model": "Maxima BLU RZ 300",
+      "specs": {
+        "gpi": 8.8,
+        "spine": 300,
+        "outer_diameter": 0.244,
+        "inner_diameter": 0.166,
+        "length_options": [
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-ce-maxima-blu-350",
+      "category": "shaft",
+      "brand": "Carbon Express",
+      "model": "Maxima BLU RZ 350",
+      "specs": {
+        "gpi": 8.2,
+        "spine": 350,
+        "outer_diameter": 0.244,
+        "inner_diameter": 0.166,
+        "length_options": [
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-victory-vap-tko-300",
+      "category": "shaft",
+      "brand": "Victory",
+      "model": "VAP TKO 300",
+      "specs": {
+        "gpi": 10.4,
+        "spine": 300,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.165,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-victory-vap-tko-350",
+      "category": "shaft",
+      "brand": "Victory",
+      "model": "VAP TKO 350",
+      "specs": {
+        "gpi": 9.6,
+        "spine": 350,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.165,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-victory-vap-tko-400",
+      "category": "shaft",
+      "brand": "Victory",
+      "model": "VAP TKO 400",
+      "specs": {
+        "gpi": 8.9,
+        "spine": 400,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.165,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-be-spartan-300",
+      "category": "shaft",
+      "brand": "Black Eagle",
+      "model": "Spartan 300",
+      "specs": {
+        "gpi": 10.2,
+        "spine": 300,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.166,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-be-spartan-350",
+      "category": "shaft",
+      "brand": "Black Eagle",
+      "model": "Spartan 350",
+      "specs": {
+        "gpi": 9.4,
+        "spine": 350,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.166,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-be-spartan-400",
+      "category": "shaft",
+      "brand": "Black Eagle",
+      "model": "Spartan 400",
+      "specs": {
+        "gpi": 8.7,
+        "spine": 400,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.166,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-be-spartan-500",
+      "category": "shaft",
+      "brand": "Black Eagle",
+      "model": "Spartan 500",
+      "specs": {
+        "gpi": 7.9,
+        "spine": 500,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.166,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-be-rampage-300",
+      "category": "shaft",
+      "brand": "Black Eagle",
+      "model": "Rampage 300",
+      "specs": {
+        "gpi": 9.8,
+        "spine": 300,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.166,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-be-rampage-350",
+      "category": "shaft",
+      "brand": "Black Eagle",
+      "model": "Rampage 350",
+      "specs": {
+        "gpi": 9.1,
+        "spine": 350,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.166,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "shaft-be-rampage-400",
+      "category": "shaft",
+      "brand": "Black Eagle",
+      "model": "Rampage 400",
+      "specs": {
+        "gpi": 8.4,
+        "spine": 400,
+        "outer_diameter": 0.246,
+        "inner_diameter": 0.166,
+        "length_options": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "construction": "carbon",
+        "verified": false
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "insert-001",
+      "category": "insert",
+      "brand": "Easton",
+      "model": "Standard Aluminum 50gr",
+      "specs": {
+        "weight_grains": 50,
+        "compatible_inner_diameter": 0.204
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "insert-002",
+      "category": "insert",
+      "brand": "Brass",
+      "model": "Heavy Brass 100gr",
+      "specs": {
+        "weight_grains": 100,
+        "compatible_inner_diameter": 0.204
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "insert-003",
+      "category": "insert",
+      "brand": "Hammer Head",
+      "model": "HIT System 75gr",
+      "specs": {
+        "weight_grains": 75,
+        "compatible_inner_diameter": 0.204
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "insert-004",
+      "category": "insert",
+      "brand": "Standard",
+      "model": "Steel Insert 25gr",
+      "specs": {
+        "weight_grains": 25,
+        "compatible_inner_diameter": 0.204
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "point-001",
+      "category": "point",
+      "brand": "Generic",
+      "model": "Field Point 100gr",
+      "specs": {
+        "weight_grains": 100,
+        "type": "field"
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "point-002",
+      "category": "point",
+      "brand": "Generic",
+      "model": "Field Point 125gr",
+      "specs": {
+        "weight_grains": 125,
+        "type": "field"
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "point-003",
+      "category": "point",
+      "brand": "Rage",
+      "model": "Hypodermic 100gr",
+      "specs": {
+        "weight_grains": 100,
+        "type": "mechanical",
+        "blade_count": 2,
+        "cut_diameter": 1.75
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "point-004",
+      "category": "point",
+      "brand": "Slick Trick",
+      "model": "Magnum 100gr",
+      "specs": {
+        "weight_grains": 100,
+        "type": "fixed",
+        "blade_count": 4,
+        "cut_diameter": 1.125
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "point-005",
+      "category": "point",
+      "brand": "Exodus",
+      "model": "Exodus 100gr",
+      "specs": {
+        "weight_grains": 100,
+        "type": "fixed",
+        "blade_count": 3,
+        "cut_diameter": 1.125
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "point-006",
+      "category": "point",
+      "brand": "Iron Will",
+      "model": "S100",
+      "specs": {
+        "weight_grains": 100,
+        "type": "fixed",
+        "blade_count": 2,
+        "cut_diameter": 1
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "vane-001",
+      "category": "vane",
+      "brand": "Bohning",
+      "model": "Blazer 2\"",
+      "specs": {
+        "weight_grains": 6,
+        "height_inches": 0.5,
+        "length_inches": 2,
+        "profile": "high"
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "vane-002",
+      "category": "vane",
+      "brand": "AAE",
+      "model": "Max Hunter",
+      "specs": {
+        "weight_grains": 7,
+        "height_inches": 0.625,
+        "length_inches": 2.1,
+        "profile": "high"
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "vane-003",
+      "category": "vane",
+      "brand": "Flex Fletch",
+      "model": "FFP-187",
+      "specs": {
+        "weight_grains": 5,
+        "height_inches": 0.5,
+        "length_inches": 1.87,
+        "profile": "low"
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "vane-004",
+      "category": "vane",
+      "brand": "Bohning",
+      "model": "X Vane 2.25\"",
+      "specs": {
+        "weight_grains": 8,
+        "height_inches": 0.55,
+        "length_inches": 2.25,
+        "profile": "mid"
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "nock-001",
+      "category": "nock",
+      "brand": "Easton",
+      "model": "G Nock",
+      "specs": {
+        "weight_grains": 10,
+        "type": "press-fit",
+        "throat_size": 0.088
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "nock-002",
+      "category": "nock",
+      "brand": "Victory",
+      "model": "S Nock",
+      "specs": {
+        "weight_grains": 10,
+        "type": "press-fit",
+        "throat_size": 0.088
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "nock-003",
+      "category": "nock",
+      "brand": "Bohning",
+      "model": "Nockturnal Lighted",
+      "specs": {
+        "weight_grains": 25,
+        "type": "lighted",
+        "throat_size": 0.088
+      },
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  ]
+}
